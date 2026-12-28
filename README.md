@@ -1,4 +1,7 @@
-# Qwen3.8-27B-Fable-5-Coding-Distilled — local benchmark on one RTX 5080
+﻿# Qwen3.8-27B-Fable-5-Coding-Distilled — local benchmark on one RTX 5080
+
+![Anti-Cheat Agentic Coding Benchmark Summary on RTX 5080](assets/argon_coding_bench_summary.png)
+
 
 Benchmark of **Qwen3.8-27B-Fable-5-Coding-Distilled** (GGUF, Q3_K_M, llama.cpp, ctx 16k, full offload on RTX 5080 16 GB) against **Qwen3.8-Flash-Next** (IQ3_XXS, same GPU, served on port 8080). Fable distill runs on port 8083. Only one model is kept on the GPU at a time; runners include watchdogs that unload/kill the other model so timings are not contaminated.
 
